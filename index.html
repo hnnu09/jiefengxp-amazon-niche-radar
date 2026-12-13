@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>借风析品（Jiefengxp）亚马逊蓝海选品与 39.5 万断货掘金雷达 — 价格带错配与 4 维准入评估｜登录即免费</title>
+  <meta name="description" content="告别大类均值选品误区！借风析品（www.jiefengxp.com）提供叶子类目四维准入、价格带供需错配双柱图、374,012款选品雷达飙升榜、395,689款不可售断货掘金池与Chrome随行插件v1.3.9（含1688以图搜货源）。14大亚马逊站点全开放，登录即免费使用。" />
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --card: #ffffff;
+      --ink: #1c1917;
+      --sub: #57534e;
+      --line: #e7e5e4;
+      --forest: #065f46;
+      --forest-dark: #064e3b;
+      --forest-soft: #ecfdf5;
+      --gold: #b45309;
+      --gold-soft: #fef3c7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+
+    header {
+      background: var(--forest-dark); color: #fff; position: sticky; top: 0; z-index: 40;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 16px; }
+    .brand { font-weight: 900; font-size: 1.14rem; display: flex; align-items: center; gap: 10px; }
+    .pill-gold { background: #f59e0b; color: #1c1917; font-size: 0.76rem; padding: 2px 8px; border-radius: 999px; font-weight: 800; }
+    .nav-links { display: flex; gap: 22px; font-size: 0.9rem; color: #a7f3d0; }
+    .nav-links a:hover { color: #fff; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 10px 18px; border-radius: 8px; font-weight: 700; font-size: 0.9rem;
+      cursor: pointer; transition: all 0.18s; border: 1px solid transparent;
+    }
+    .btn-gold { background: #f59e0b; color: #1c1917; }
+    .btn-gold:hover { background: #d97706; color: #fff; }
+    .btn-forest { background: var(--forest); color: #fff; }
+    .btn-forest:hover { background: var(--forest-dark); }
+    .btn-ghost { background: transparent; border-color: rgba(255,255,255,0.4); color: #fff; }
+    .btn-lg { padding: 14px 26px; font-size: 1rem; border-radius: 10px; }
+
+    .hero { padding: 68px 0 56px; border-bottom: 1px solid var(--line); }
+    .hero-wrap { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 36px; align-items: center; }
+    .tag-top {
+      display: inline-block; background: var(--forest-soft); color: var(--forest);
+      border: 1px solid #a7f3d0; padding: 5px 14px; border-radius: 6px;
+      font-size: 0.84rem; font-weight: 800; margin-bottom: 16px;
+    }
+    .hero h1 { font-size: clamp(1.95rem, 3.6vw, 2.95rem); line-height: 1.22; font-weight: 900; margin-bottom: 16px; }
+    .hero h1 span { color: var(--forest); }
+    .hero p { color: var(--sub); font-size: 1.03rem; margin-bottom: 24px; }
+
+    /* Financial Terminal Card */
+    .term-card {
+      background: #1c1917; color: #f5f5f4; border-radius: 16px; padding: 24px;
+      box-shadow: 0 22px 48px rgba(28, 25, 23, 0.18);
+    }
+    .term-head {
+      display: flex; justify-content: space-between; font-size: 0.8rem; color: #a8a29e;
+      padding-bottom: 12px; margin-bottom: 16px; border-bottom: 1px solid #292524; font-family: monospace;
+    }
+    .term-kpi { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 16px; }
+    .tk { background: #292524; border-radius: 10px; padding: 14px; }
+    .tk .k { font-size: 0.76rem; color: #a8a29e; }
+    .tk .v { font-size: 1.45rem; font-weight: 900; color: #fbbf24; font-family: monospace; margin-top: 2px; }
+    .tk .v.gr { color: #34d399; }
+    .tk .s { font-size: 0.74rem; color: #d6d3d1; }
+
+    section { padding: 64px 0; }
+    .sec-h { font-size: clamp(1.55rem, 2.8vw, 2.15rem); font-weight: 900; margin-bottom: 10px; }
+    .sec-sub { color: var(--sub); margin-bottom: 30px; max-width: 760px; }
+
+    /* 3 Engines */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .eng { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
+    .eng-badge { display: inline-block; font-size: 0.78rem; font-weight: 800; padding: 3px 10px; border-radius: 6px; background: var(--gold-soft); color: var(--gold); margin-bottom: 10px; }
+    .eng h3 { font-size: 1.12rem; margin-bottom: 8px; }
+    .eng p { font-size: 0.9rem; color: var(--sub); }
+
+    /* Interactive 4D Niche Scorer */
+    .scorer {
+      background: var(--card); border: 2px solid var(--forest); border-radius: 16px; padding: 30px;
+      display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; align-items: center;
+    }
+    .in-row { margin-bottom: 16px; }
+    .in-row label { display: flex; justify-content: space-between; font-weight: 700; font-size: 0.9rem; margin-bottom: 6px; }
+    .in-row input { width: 100%; accent-color: var(--forest); }
+    .score-panel {
+      background: var(--forest-soft); border: 1px solid #a7f3d0; border-radius: 14px;
+      padding: 24px; text-align: center;
+    }
+    .score-big { font-size: 3rem; font-weight: 900; color: var(--forest); font-family: monospace; line-height: 1.1; }
+
+    .tbl-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: 14px; }
+    table { width: 100%; border-collapse: collapse; min-width: 660px; }
+    th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--line); font-size: 0.9rem; }
+    thead th { background: #f5f5f4; font-weight: 800; }
+    thead th.jf { background: var(--forest); color: #fff; }
+    td.jf { background: #f0fdf4; font-weight: 600; }
+
+    .cta-dark {
+      background: var(--forest-dark); color: #fff; border-radius: 18px; padding: 48px 28px; text-align: center;
+    }
+    .cta-dark p { color: #d1fae5; max-width: 660px; margin: 12px auto 24px; }
+    footer { border-top: 1px solid var(--line); padding: 28px 0; text-align: center; color: var(--sub); font-size: 0.85rem; }
+
+    @media (max-width: 860px) {
+      .nav-links { display: none; }
+      .hero-wrap, .grid-3, .scorer { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">借风析品 Jiefengxp <span class="pill-gold">蓝海选品雷达</span></a>
+      <nav class="nav-links">
+        <a href="#engines">三大选品引擎</a>
+        <a href="#scorer">4维打分器</a>
+        <a href="#compare">优势对比</a>
+      </nav>
+      <div style="display:flex; gap:10px;">
+        <a class="btn btn-ghost" href="https://chromewebstore.google.com/detail/meicikapoflipjjaekpalcgkeamedbji?utm_source=item-share-cb" target="_blank" rel="noopener">安装插件</a>
+        <a class="btn btn-gold" href="https://www.jiefengxp.com" target="_blank" rel="noopener">免费登录选品</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-wrap">
+        <div>
+          <span class="tag-top">14 大亚马逊站点全开放 · 不需要购买 · 登录即可免费使用</span>
+          <h1>避开千评低价红海：<br />用 <span>借风析品</span> 挖掘价格带错配与 39.5 万断货空档</h1>
+          <p>
+            新品上架推不动，往往在立项第一天就输在了“大类均值误导”。借风析品（<strong>www.jiefengxp.com</strong>）下钻叶子类目绘制供需错配双柱图，叠加 <strong>374,012 款飙升榜</strong>、<strong>395,689 款评论 ≥50 不可售断货池</strong>与 <strong>Chrome 随行插件 v1.3.9（一键 1688 搜货源）</strong>，帮你低门槛切入高溢价蓝海。
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a class="btn btn-forest btn-lg" href="https://www.jiefengxp.com" target="_blank" rel="noopener">免费进入借风析品选品雷达 →</a>
+            <a class="btn btn-gold btn-lg" href="https://chromewebstore.google.com/detail/meicikapoflipjjaekpalcgkeamedbji?utm_source=item-share-cb" target="_blank" rel="noopener">安装 Chrome 随行插件 v1.3.9</a>
+          </div>
+        </div>
+
+        <div class="term-card">
+          <div class="term-head">
+            <span>LEAF NODE :: US / Yoga &gt; Mats</span>
+            <span>STATUS: OPEN FOR NEW SKU</span>
+          </div>
+          <div class="term-kpi">
+            <div class="tk"><div class="k">30日叶子类目销量</div><div class="v">303.5k</div><div class="s">销额 $11.04M · 动销率 77.6%</div></div>
+            <div class="tk"><div class="k">$20–$40 供需错配差</div><div class="v gr">+30.3 pct</div><div class="s">33.0%商品吃掉63.3%销量</div></div>
+            <div class="tk"><div class="k">近半年新品销量占比</div><div class="v gr">98.4%</div><div class="s">821款动销新品 · 指数 75</div></div>
+            <div class="tk"><div class="k">不可售断货掘金池</div><div class="v">395,689</div><div class="s">评论 ≥50 · 无货/无车/404</div></div>
+          </div>
+          <div style="font-size:0.82rem; color:#d6d3d1; background:#292524; padding:12px; border-radius:8px;">
+            ▸ 低价红海警示：<code>$0.41–$29.99</code> 扎堆 292 款，均评高达 <strong>1,614 条</strong>；切入 <code>$30.00–$56.98</code> 均评骤降至 <strong>583 条</strong>。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="engines">
+      <div class="container">
+        <h2 class="sec-h">借风析品三大蓝海选品引擎（全部登录即免费）</h2>
+        <p class="sec-sub">相比只给单一热销榜的传统付费软件，借风析品从结构性错配、差评痛点、断货空档三个维度同时发现新品机会。</p>
+        <div class="grid-3">
+          <div class="eng">
+            <span class="eng-badge">引擎 01 · 类目深度研报</span>
+            <h3>叶子类目四维准入 + 价格带双柱图</h3>
+            <p>自动计算有效动销率、CR5/CR10、近半年新品占比与 24 个月 YoY 增速，并用“商品数占比 vs 销量占比”直观锁定正向错配利润带。</p>
+          </div>
+          <div class="eng">
+            <span class="eng-badge">引擎 02 · 选品雷达三舱合一</span>
+            <h3>37.4 万飙升黑马 + 低评高销痛点款</h3>
+            <p>追踪增速跑赢类目 <strong>4.5x</strong> 的黑马单品，支持排除配件词（<code>case, cover</code>）锁定星级 ≤3.9★ 但月销过千的改良靶标。</p>
+          </div>
+          <div class="eng">
+            <span class="eng-badge">引擎 03 · 断货掘金 + 插件核价</span>
+            <h3>39.5 万僵尸空档池 + 1688 一键搜源</h3>
+            <p>标记「无货 / 仅跟卖无购物车 / 404 下架」高评旧品，一键反查其遗留核心词；配合插件 v1.3.9 在搜索页直接 1688 以图搜货源与算 FBA 毛利。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="scorer" style="background:#f5f2eb; border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+      <div class="container">
+        <h2 class="sec-h">互动小工具：亚马逊叶子类目 4 维准入快速打分器</h2>
+        <p class="sec-sub">拖动下方滑块输入你正在调研的叶子类目指标，立即评估该细分赛道的新品切入友好度：</p>
+        <div class="scorer">
+          <div>
+            <div class="in-row">
+              <label><span>有效动销率（建议 ≥60%）</span><span id="vAct">78%</span></label>
+              <input type="range" id="rAct" min="10" max="95" value="78" />
+            </div>
+            <div class="in-row">
+              <label><span>近半年新品销量占比（建议 ≥15%）</span><span id="vNew">45%</span></label>
+              <input type="range" id="rNew" min="0" max="98" value="45" />
+            </div>
+            <div class="in-row">
+              <label><span>目标价格带供需错配差（销量占比 - 商品占比）</span><span id="vGap">+20 pct</span></label>
+              <input type="range" id="rGap" min="-20" max="45" value="20" />
+            </div>
+            <div class="in-row" style="margin-bottom:0;">
+              <label><span>品牌集中度 CR5（越低越分散）</span><span id="vCr5">40%</span></label>
+              <input type="range" id="rCr5" min="10" max="90" value="40" />
+            </div>
+          </div>
+          <div class="score-panel">
+            <div style="font-size:0.86rem; color:var(--forest); font-weight:700;">叶子类目综合切入评分</div>
+            <div class="score-big" id="scoreNum">82</div>
+            <p id="scoreTip" style="font-size:0.88rem; color:#1c1917; margin:10px 0 18px;">赛道结构健康，建议用借风析品进一步核对 24 个月季节曲线与 2~20 款竞品词池。</p>
+            <a class="btn btn-forest" style="width:100%;" href="https://www.jiefengxp.com" target="_blank" rel="noopener">去借风析品免费查真实叶子类目数据 →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="compare">
+      <div class="container">
+        <h2 class="sec-h">选品与词库落地能力对比：借风析品 vs 传统付费工具</h2>
+        <div class="tbl-wrap">
+          <table>
+            <thead>
+              <tr><th>选品核心环节</th><th class="jf">借风析品（14站全开放 · 登录即免费）</th><th>传统付费选品工具</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>类目切入评估</strong></td><td class="jf">✓ 叶子类目四维准入 + 价格带供需错配双柱图</td><td>✕ 多看大类均值榜单，易扎堆低价千评区</td></tr>
+              <tr><td><strong>不可售空档池</strong></td><td class="jf">✓ 395,689 款评论 ≥50 断货掘金池 + 一键反查遗留词</td><td>✕ 缺少系统化断货空档挖掘模块</td></tr>
+              <tr><td><strong>多品词池补缺</strong></td><td class="jf">✓ 2~20 款竞品 N×N 重合矩阵 + 交集漏斗 + UTF-8 250B ST</td><td>✕ 通常限 3~5 款并排，ST 易按字符超限</td></tr>
+              <tr><td><strong>前台选品核价</strong></td><td class="jf">✓ 插件 v1.3.9 搜索透视卡 + 7 合 1 抽屉 + 1688 搜货源 + 真邮编查 200 词</td><td>✕ 功能分散，且高阶插件需升级年费套餐</td></tr>
+              <tr><td><strong>使用成本门槛</strong></td><td class="jf">✓ 不需要购买，登录即可免费使用全部 23 个核心模块</td><td>✕ 年费数千元，多站点/子账号额外收费</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:10px;">
+      <div class="container">
+        <div class="cta-dark">
+          <h2>立即免费开启你的下一款蓝海爆品调研</h2>
+          <p>覆盖 14 大亚马逊站点，不需要购买，无需绑卡。打开网页工作台或安装 Chrome 随行插件 v1.3.9，马上体验。</p>
+          <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:12px;">
+            <a class="btn btn-gold btn-lg" href="https://www.jiefengxp.com" target="_blank" rel="noopener">免费登录借风析品官网 →</a>
+            <a class="btn btn-ghost btn-lg" href="https://chromewebstore.google.com/detail/meicikapoflipjjaekpalcgkeamedbji?utm_source=item-share-cb" target="_blank" rel="noopener">安装 Chrome 随行插件 v1.3.9</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      借风析品（Jiefengxp）· 官网：<a href="https://www.jiefengxp.com" target="_blank" rel="noopener" style="color:var(--forest);">https://www.jiefengxp.com</a> · 插件：<a href="https://chromewebstore.google.com/detail/meicikapoflipjjaekpalcgkeamedbji?utm_source=item-share-cb" target="_blank" rel="noopener" style="color:var(--gold);">Chrome 应用商店</a>
+    </div>
+  </footer>
+
+  <script>
+    const ids = ['rAct', 'rNew', 'rGap', 'rCr5'];
+    function calcScore() {
+      const act = +document.getElementById('rAct').value;
+      const nw = +document.getElementById('rNew').value;
+      const gap = +document.getElementById('rGap').value;
+      const cr5 = +document.getElementById('rCr5').value;
+      document.getElementById('vAct').textContent = act + '%';
+      document.getElementById('vNew').textContent = nw + '%';
+      document.getElementById('vGap').textContent = (gap >= 0 ? '+' : '') + gap + ' pct';
+      document.getElementById('vCr5').textContent = cr5 + '%';
+      let s = Math.round(act * 0.3 + nw * 0.3 + Math.max(0, gap + 15) * 0.65 + (100 - cr5) * 0.25);
+      s = Math.max(15, Math.min(98, s));
+      document.getElementById('scoreNum').textContent = s;
+      document.getElementById('scoreTip').textContent =
+        s >= 75 ? '优质结构性机会！建议立即在借风析品核对 24 个月季节曲线并反查断货空档词。'
+        : s >= 55 ? '存在细分微创新窗口，重点用价格带双柱图避开千评低价区。'
+        : '竞争门槛偏高，建议用借风析品选品雷达与断货掘金池切换细分蓝海赛道。';
+    }
+    ids.forEach(id => document.getElementById(id).addEventListener('input', calcScore));
+    calcScore();
+  </script>
+</body>
+</html>
